@@ -1,8 +1,8 @@
 # Yale Data-Intensive Social Science Center
 
-To learn more about or contact us, visit [dissc.yale.edu](https://dissc.yale.edu).
+The Data Intensive Social Science Center (DISSC) partners with Yale social science researchers across every phase of the research lifecycle, lowering the barriers to research and helping shape impactful studies. To learn more about or contact us, visit [dissc.yale.edu](https://dissc.yale.edu).
 
-See our [documentation site](https://dissc-yale.github.io/docs/) for some guides relating to working with data.
+See our [documentation site](https://dissc-yale.github.io/docs/) for some guides relating to working with data. 
 
 ## Repositories
 
