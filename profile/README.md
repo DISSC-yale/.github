@@ -28,8 +28,6 @@ These repositories each have a data exploration site associated with them.
   - This represents a basic data exploration site.
 - [WorkInData](https://github.com/DISSC-yale/WorkInData)
   - This includes an R package used to prepare the higher-level data that is then used in a more complex data exploration site.
-- [ct-ed](https://github.com/DISSC-yale/ct-ed): Connecticut Education
-  - This site has more custom functionality used to dynamically rerun a formula with adjustable parameters.
 
 ### AI
 
